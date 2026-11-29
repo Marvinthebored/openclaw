@@ -1,0 +1,8 @@
+iPhone build 102521, November 29, 2026 (UTC+08:00).
+Excerpt from saved chat history. Internal identifiers and tool output omitted.
+
+12:17:12 User: Hey, what's the weather in Moscow next Thursday?
+12:17:15 Gateway: The user stopped this task. Do not retry unless the user asks again.
+12:17:19 Talk: That task was cancelled, so there’s no forecast to report. If you want, ask again and I’ll fetch the latest outlook for Moscow next Thursday.
+12:17:32 User: Actually, can you fetch me the forecast for New York next Thursday?
+12:17:54 Assistant: Next Thursday is **December 3**. I couldn’t find a reliable day-specific forecast yet; the available results are mostly long-range statistical outlooks, not a real forecast. At this range, conditions and temperatures are too uncertain to call—check again closer to the date.
