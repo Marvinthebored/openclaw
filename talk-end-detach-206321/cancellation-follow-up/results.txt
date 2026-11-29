@@ -1,0 +1,35 @@
+PR #206321: cancellation follow-up
+Before: e66ca8a782769fd97b6868b6acdf45d704ee0dd6
+After: b117778bf58e551ec1da63b11d95be416d2940eb
+
+Generic host abort on the old head:
+
+Fixed head; targeted verification:
+ [32m✓[39m [30m[42m unit [49m[39m src/talk/agent-run-control.test.ts[2m > [22mcontrolRealtimeVoiceAgentRun[2m > [22mreports a generic host abort as a neutral cancellation[32m 1[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m src/talk/agent-run-control.test.ts[2m > [22mcontrolRealtimeVoiceAgentRun[2m > [22mcancels the active run without queueing a steering message[32m 1[2mms[22m[39m
+[2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[32m87 passed[39m[22m[90m (87)[39m
+[2m Test Files [22m [1m[32m3 passed[39m[22m[90m (3)[39m
+[2m      Tests [22m [1m[32m39 passed[39m[22m[2m | [22m[33m120 skipped[39m[90m (159)[39m
+Scoped tsgo: exit 0 (changed production entry points and repo declarations, GOMAXPROCS=2).
+
+Google Live (authorized proof resolver, minimal constrained WebSocket setup):
+model GET 200 gemini-3.1-flash-live-preview
+mint 200 OK
+socket opened
+close 1011 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billi
+Live consult teardown and Stop could not run because setup closed before admission.
+
+Continuity reset (real Gateway + bundled UI; scripted provider and model):
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m1 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (2)[39m
+
+Upgrade (proofgw scratch; same state directory):
+Stable: OpenClaw 2026.11.10 (6ea542f). Stable doctor reconciled the generated scratch config; config set then saved Talk settings.
+chat.send true 
+chat.history assistant marker verified; messages 2
+Switched only the code to b117778bf58. Gateway became ready.
+Talk config matches
+chat.history assistant marker verified; messages 2
+Browser failure TimeoutError locator.waitFor: Timeout 25000ms exceeded.
+No live Talk success demonstrated. Scratch resolver has no OpenAI key through the checked env or provider-config routes.
