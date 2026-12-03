@@ -1,0 +1,7 @@
+stage,description,olderPageLoadsAtTop,heldWithin8pt,movedOver8pt,rowNotMeasured,readerTouchedFirst,notAtTop,noPublish,worstHeldDeviationPt
+S1,row anchor with one correction only; missing fixes 1-5,8,1,4,3,0,0,0,758.3
+S2,keeps correcting for 1.5 s; scroll-to-row used an inner id (issue 1); missing fixes 1-5,5,2,0,3,0,2,0,0
+S3,fix 1 (scroll by ForEach identity); missing fixes 2-5,9,6,0,3,0,0,0,0
+S4,fixes 1-2 (renamed row found again); missing fixes 3-5,11,7,0,3,1,0,1,0
+S5,fixes 1-4; missing fix 5 (nearest row and hold the text),16,9,0,7,0,0,0,0
+FINAL,all fixes 1-6 (the landing logic of the PR; see README for the difference to the PR head),14,13,0,1,0,2,1,6

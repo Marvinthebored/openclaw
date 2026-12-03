@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" font-family="sans-serif" font-size="11">
+<rect width="640" height="240" fill="white"/>
+<line x1="40" y1="120.0" x2="600" y2="120.0" stroke="#888" stroke-dasharray="4"/>
+<polyline points="119.4,20.0 143.9,120.0 153.2,120.0 163.4,120.0 173.8,120.0 184.1,120.0 194.4,120.0 204.8,120.0 215.1,120.0 225.5,120.0 235.8,120.0 246.2,120.0 256.6,120.0 266.9,120.0 277.3,120.0 287.6,120.0 297.9,120.0 308.3,120.0 318.6,120.0 329.0,120.0 339.3,120.0 349.7,120.0 360.1,120.0 370.4,120.0 380.7,120.0 391.1,120.0 401.4,120.0 411.7,120.0 422.0,120.0 432.4,120.0 442.8,120.0 453.2,120.0 463.4,120.0 473.9,120.0 484.2,120.0 494.5,120.0 504.8,120.0 515.2,120.0 525.5,120.0 535.9,120.0 546.2,120.0 556.5,120.0 566.9,120.0" fill="none" stroke="#1f6fd0" stroke-width="2"/>
+<text x="40" y="14">FINAL-L03 (until reader touch at 902 ms): reading row screen y minus its y before the insert (pt). Red = row not laid out.</text>
+<text x="2" y="33.1">+50</text><text x="2" y="124.0">0</text><text x="2" y="214.9">-50</text>
+<text x="123.4" y="48.0" fill="#b00">one sample +4116 pt (off scale)</text>
+<text x="40" y="236">0 ms (insert)</text><text x="540" y="236">902 ms</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" font-family="sans-serif" font-size="11">
+<rect width="640" height="240" fill="white"/>
+<line x1="40" y1="120.0" x2="600" y2="120.0" stroke="#888" stroke-dasharray="4"/>
+<polyline points="65.2,120.0" fill="none" stroke="#1f6fd0" stroke-width="2"/>
+<text x="40" y="14">S4-L12 (until reader touch at 432 ms): reading row screen y minus its y before the insert (pt). Red = row not laid out.</text>
+<text x="2" y="33.1">+50</text><text x="2" y="124.0">0</text><text x="2" y="214.9">-50</text>
+
+<text x="40" y="236">0 ms (insert)</text><text x="540" y="236">432 ms</text>
+</svg>

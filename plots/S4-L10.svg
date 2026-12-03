@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" font-family="sans-serif" font-size="11">
+<rect width="640" height="240" fill="white"/>
+<line x1="40" y1="120.0" x2="600" y2="120.0" stroke="#888" stroke-dasharray="4"/>
+<polyline points="48.5,120.0 313.2,120.0 333.0,120.0 345.3,120.0 357.5,120.0 369.8,120.0 382.1,120.0 394.4,120.0 406.6,120.0 418.9,120.0 431.4,120.0 443.6,120.0 455.8,120.0 468.1,120.0 480.3,120.0 492.6,120.0 504.9,120.0 517.2,120.0 529.4,120.0 541.7,120.0 554.0,120.0" fill="none" stroke="#1f6fd0" stroke-width="2"/>
+<text x="40" y="14">S4-L10 (until reader touch at 760 ms): reading row screen y minus its y before the insert (pt). Red = row not laid out.</text>
+<text x="2" y="33.1">+50</text><text x="2" y="124.0">0</text><text x="2" y="214.9">-50</text>
+
+<text x="40" y="236">0 ms (insert)</text><text x="540" y="236">760 ms</text>
+</svg>
